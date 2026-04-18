@@ -1,4 +1,4 @@
-<img width="2559" height="1329" alt="屏幕截图 2026-04-18 170836" src="https://github.com/user-attachments/assets/7f0f8b84-7ddb-4745-8dcb-bbfcb878c895" /><img width="2559" height="1332" alt="屏幕截图 2026-04-18 170928" src="https://github.com/user-attachments/assets/ab160be4-b09a-4d87-bcd4-76483ea0730d" /><h1 align="center">Music Website</h1>
+<h1 align="center">Music Website</h1>
 
 <br/>
 
